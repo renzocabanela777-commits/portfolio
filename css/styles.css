@@ -228,7 +228,51 @@ a { color: inherit; }
   width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top;
   transition: transform .5s cubic-bezier(.2, .8, .2, 1);
 }
-a.shot:hover img { transform: scale(1.025); }
+a.shot:hover img, button.shot:hover img { transform: scale(1.025); }
+button.shot { width: 100%; padding: 0; font: inherit; cursor: zoom-in; text-align: left; }
+button.link { border: 0; padding: 0 0 2px; font: inherit; font-weight: 600; color: inherit; cursor: pointer; background-color: transparent; }
+.project__row { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 1.5rem; }
+.project__row .project__soon { margin: 0; }
+
+/* Vista previa en ventana */
+.preview {
+  width: min(1100px, calc(100vw - 2rem));
+  height: calc(100svh - 2rem);
+  max-height: none; max-width: none;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: var(--pared);
+  color: var(--azul);
+  overflow: hidden;
+}
+.preview[open] { display: flex; flex-direction: column; animation: preview-in .35s cubic-bezier(.2, .8, .2, 1); }
+.preview::backdrop { background: rgba(20, 34, 56, .72); }
+@keyframes preview-in { from { opacity: 0; transform: translateY(24px); } }
+.preview__head {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: .9rem 1.25rem;
+  border-bottom: 1px solid var(--linea);
+}
+.preview__title { margin: 0; font: 700 1.15rem/1.2 var(--display); }
+.preview__note { margin: .1rem 0 0; color: var(--gris); font-size: .9rem; }
+.preview__close {
+  flex: none;
+  font: 600 .9rem/1 var(--body);
+  color: var(--azul); background: transparent;
+  border: 1.5px solid var(--azul); border-radius: 999px;
+  padding: .6rem 1rem; cursor: pointer;
+}
+.preview__close:hover { background: var(--azul); color: var(--pared); }
+.preview__body { flex: 1; overflow-y: auto; overscroll-behavior: contain; background: #e8ebec; }
+.preview__body img { width: 100%; }
+@media (max-width: 600px) {
+  /* la captura de celular trae un margen vacío al final: se recorta */
+  .preview__body img { aspect-ratio: 800 / 10050; object-fit: cover; object-position: top; }
+  .preview { width: calc(100vw - 1rem); height: calc(100svh - 1rem); }
+  .preview__head { padding: .75rem 1rem; }
+}
+@media (prefers-reduced-motion: reduce) { .preview[open] { animation: none; } }
 
 .project__kind { margin: 0 0 .35rem; color: var(--gris); font-size: .9rem; }
 .project h3 {

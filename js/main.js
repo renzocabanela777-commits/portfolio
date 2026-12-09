@@ -89,3 +89,20 @@ const markCurrent = () => {
 };
 window.addEventListener('scroll', markCurrent, { passive: true });
 markCurrent();
+
+// Vista previa de proyectos sin publicar (ventana con la página completa)
+document.querySelectorAll('[data-preview]').forEach((btn) => {
+  const dialog = document.getElementById(btn.dataset.preview);
+  if (!dialog) return;
+  btn.addEventListener('click', () => {
+    dialog.showModal();
+    dialog.querySelector('.preview__body').scrollTop = 0;
+    document.body.style.overflow = 'hidden';
+  });
+});
+document.querySelectorAll('dialog.preview').forEach((dialog) => {
+  dialog.querySelector('[data-close]').addEventListener('click', () => dialog.close());
+  // tocar afuera de la ventana también la cierra
+  dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+  dialog.addEventListener('close', () => { document.body.style.overflow = ''; });
+});

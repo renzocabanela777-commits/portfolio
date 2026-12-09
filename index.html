@@ -117,16 +117,19 @@
         </article>
 
         <article class="project">
-          <div class="shot">
+          <button class="shot" type="button" data-preview="tucumanita" aria-label="Abrir la vista previa de La Tucumanita">
             <span class="shot__bar"><span class="shot__url">Todavía sin publicar</span></span>
             <img src="img/proyectos/tucumanita.jpg" alt="Landing del restaurante La Tucumanita" width="1440" height="900" loading="lazy">
-          </div>
+          </button>
           <div class="project__info">
             <p class="project__kind">Landing para un restaurante</p>
             <h3>La Tucumanita</h3>
             <p>Cocina norteña en Pilar. Cuenta la historia de la familia, muestra la carta y lleva a reservar mesa por WhatsApp. La olla de locro de la portada está dibujada en código.</p>
             <ul class="tags" aria-label="Tecnologías"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-            <p class="project__soon"><span class="dot dot--ocre" aria-hidden="true"></span>En desarrollo</p>
+            <div class="project__row">
+              <button class="link" type="button" data-preview="tucumanita">Ver la vista previa</button>
+              <p class="project__soon"><span class="dot dot--ocre" aria-hidden="true"></span>En desarrollo</p>
+            </div>
           </div>
         </article>
       </div>
@@ -234,6 +237,22 @@
       <a href="#top">Volver arriba</a>
     </footer>
   </section>
+
+  <dialog class="preview" id="tucumanita" aria-labelledby="preview-title">
+    <div class="preview__head">
+      <div>
+        <p id="preview-title" class="preview__title">La Tucumanita</p>
+        <p class="preview__note">Vista previa de la página completa. Bajá para recorrerla.</p>
+      </div>
+      <button class="preview__close" type="button" data-close>Cerrar</button>
+    </div>
+    <div class="preview__body">
+      <picture>
+        <source media="(max-width: 600px)" srcset="img/proyectos/tucumanita-celular.jpg" width="800" height="10240">
+        <img src="img/proyectos/tucumanita-completa.jpg" alt="Página completa de La Tucumanita: portada, historia, carta, reservas, opiniones y cómo llegar" width="1280" height="4912" loading="lazy">
+      </picture>
+    </div>
+  </dialog>
 
   <script src="js/main.js"></script>
 </body>
