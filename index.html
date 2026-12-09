@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Renzo Cabanela Quantin · Desarrollo web</title>
+  <meta name="description" content="Renzo Cabanela Quantin, estudiante de Desarrollo de Software en la UNPilar. Sitios web, catálogos y plataformas para negocios y clubes de Pilar.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#f3f4f2">
+  <meta property="og:title" content="Renzo Cabanela Quantin · Desarrollo web">
+  <meta property="og:description" content="Sitios web, catálogos y plataformas para negocios y clubes de Pilar.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="topbar">
+   <div class="nav">
+    <a class="nav__mark" href="#top" aria-label="Inicio">RCQ</a>
+    <nav aria-label="Secciones">
+      <ul class="nav__links">
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+   </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__head">
+        <h1 class="hero__name" id="hero-title">
+          <span class="line"><span>Renzo</span></span>
+          <span class="line"><span>Cabanela Quantin</span></span>
+        </h1>
+        <span class="hero__avatar"><img src="img/renzo.jpg" alt="Renzo Cabanela Quantin" width="960" height="1280"></span>
+      </div>
+
+      <div class="hero__row">
+        <div class="hero__body">
+          <p class="hero__intro">
+            Hago sitios web para negocios y clubes de Pilar: catálogos con pedido por WhatsApp,
+            landings para locales y una plataforma para que los clubes consigan sponsors.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--solid" href="#proyectos">Ver proyectos</a>
+            <a class="btn" href="https://wa.me/5491126453243" target="_blank" rel="noopener">Escribime por WhatsApp</a>
+          </div>
+        </div>
+
+        <dl class="hero__facts">
+          <div><dt>Estudio</dt><dd>Desarrollo de Software, UNPilar</dd></div>
+          <div><dt>Vivo en</dt><dd>Villa Rosa, Pilar</dd></div>
+          <div><dt>Ahora</dt><dd><span class="dot" aria-hidden="true"></span>Disponible para trabajo y proyectos</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="sec" id="proyectos" aria-labelledby="work-title">
+      <header class="sec-head">
+        <h2 id="work-title">Proyectos</h2>
+        <p>Una plataforma propia y sitios hechos para negocios de la zona.</p>
+      </header>
+
+      <!-- Proyecto principal -->
+      <article class="project project--main">
+        <a class="shot" href="https://clubsponsor-ai.vercel.app" target="_blank" rel="noopener" aria-label="Abrir ClubSponsor AI">
+          <span class="shot__bar"><span class="shot__url">clubsponsor-ai.vercel.app</span></span>
+          <img src="img/proyectos/clubsponsor.jpg" alt="Página de inicio de ClubSponsor AI" width="1440" height="900" loading="lazy">
+        </a>
+        <div class="project__info">
+          <p class="project__kind">Proyecto propio, 2026</p>
+          <h3>ClubSponsor AI</h3>
+          <p class="project__lead">Una plataforma para que los clubes de barrio y del ascenso consigan sponsors sin intermediarios.</p>
+          <p>El club carga sus datos y la plataforma le arma un Media Kit con link propio, le muestra empresas de la zona en un mapa y lo ayuda a escribirles por WhatsApp. Tiene login, panel del club y un seguimiento de cada contacto hasta cerrar el acuerdo.</p>
+          <ul class="tags" aria-label="Tecnologías">
+            <li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Tailwind</li><li>OpenStreetMap</li>
+          </ul>
+          <a class="link" href="https://clubsponsor-ai.vercel.app" target="_blank" rel="noopener">Ver el sitio</a>
+        </div>
+      </article>
+
+      <!-- Sitios para negocios -->
+      <div class="work__list">
+        <article class="project">
+          <a class="shot" href="https://catalogo-stanley.netlify.app" target="_blank" rel="noopener" aria-label="Abrir el catálogo Stanley">
+            <span class="shot__bar"><span class="shot__url">catalogo-stanley.netlify.app</span></span>
+            <img src="img/proyectos/stanley.jpg" alt="Catálogo Stanley con termos y mates" width="1440" height="900" loading="lazy">
+          </a>
+          <div class="project__info">
+            <p class="project__kind">Catálogo para reventa</p>
+            <h3>Stanley</h3>
+            <p>Termos, mates y botellas con filtros por tipo, orden por precio y pedido directo por WhatsApp. También armé el flyer para difundirlo en estados.</p>
+            <ul class="tags" aria-label="Tecnologías"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Netlify</li></ul>
+            <a class="link" href="https://catalogo-stanley.netlify.app" target="_blank" rel="noopener">Ver el catálogo</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="shot" href="https://catalogo-ferreteria-jd.netlify.app" target="_blank" rel="noopener" aria-label="Abrir el catálogo de Ferretería JD">
+            <span class="shot__bar"><span class="shot__url">catalogo-ferreteria-jd.netlify.app</span></span>
+            <img src="img/proyectos/ferreteria.jpg" alt="Catálogo de Ferretería JD" width="1440" height="900" loading="lazy">
+          </a>
+          <div class="project__info">
+            <p class="project__kind">Catálogo para una ferretería</p>
+            <h3>Ferretería JD</h3>
+            <p>Casi 50 productos en 8 rubros, con buscador y consulta de precio y stock por WhatsApp. Las fotos del local las usé para que se sienta el negocio real.</p>
+            <ul class="tags" aria-label="Tecnologías"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Netlify</li></ul>
+            <a class="link" href="https://catalogo-ferreteria-jd.netlify.app" target="_blank" rel="noopener">Ver el catálogo</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="shot">
+            <span class="shot__bar"><span class="shot__url">Todavía sin publicar</span></span>
+            <img src="img/proyectos/tucumanita.jpg" alt="Landing del restaurante La Tucumanita" width="1440" height="900" loading="lazy">
+          </div>
+          <div class="project__info">
+            <p class="project__kind">Landing para un restaurante</p>
+            <h3>La Tucumanita</h3>
+            <p>Cocina norteña en Pilar. Cuenta la historia de la familia, muestra la carta y lleva a reservar mesa por WhatsApp. La olla de locro de la portada está dibujada en código.</p>
+            <ul class="tags" aria-label="Tecnologías"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <p class="project__soon"><span class="dot dot--ocre" aria-hidden="true"></span>En desarrollo</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="sec about" id="sobre-mi" aria-labelledby="about-title">
+      <header class="sec-head">
+        <h2 id="about-title">Sobre mí</h2>
+        <p>Lo que estudio, dónde trabajé y con qué herramientas armo los sitios.</p>
+      </header>
+
+      <div class="about__grid">
+        <div class="about__bio">
+          <p class="about__lead">
+            Tengo 19 años y vivo en Villa Rosa, Pilar. Estudio Desarrollo de Software en la UNPilar
+            y en paralelo armo sitios para negocios de la zona.
+          </p>
+          <p>
+            También trabajé atendiendo al público y remodelando casas en Detroit, Estados Unidos.
+            De esos trabajos me traje dos cosas que uso en cada proyecto: escuchar bien qué necesita la otra
+            persona y entregar en el plazo que acordamos.
+          </p>
+
+          <h3 class="about__sub">Con qué trabajo</h3>
+          <dl class="stack">
+            <div><dt>Sitios y apps</dt><dd>HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind</dd></div>
+            <div><dt>Datos y login</dt><dd>Supabase (PostgreSQL), Python inicial</dd></div>
+            <div><dt>Publicar</dt><dd>Git y GitHub, Vercel, Netlify</dd></div>
+          </dl>
+        </div>
+
+        <div class="about__cv">
+          <h3 class="about__sub">Experiencia</h3>
+          <ol class="timeline">
+            <li>
+              <p class="timeline__date">Ago. a nov. 2026</p>
+              <div>
+                <h4>Detroit House Rescue</h4>
+                <p class="timeline__place">Detroit, Michigan, Estados Unidos</p>
+                <p>Remodelación y reparación de viviendas en equipo, con herramientas manuales y eléctricas y plazos de entrega por obra.</p>
+              </div>
+            </li>
+            <li>
+              <p class="timeline__date">Nov. 2025 a ene. 2026</p>
+              <div>
+                <h4>Alfaro Heladería y Café</h4>
+                <p class="timeline__place">Presidente Derqui, Pilar</p>
+                <p>Atención al cliente en mostrador, manejo de caja, control de stock y reposición.</p>
+              </div>
+            </li>
+          </ol>
+
+          <h3 class="about__sub">Estudios</h3>
+          <ol class="timeline">
+            <li>
+              <p class="timeline__date">2026 a hoy</p>
+              <div>
+                <h4>Universidad Nacional de Pilar</h4>
+                <p class="timeline__place">Desarrollo de Software</p>
+              </div>
+            </li>
+            <li>
+              <p class="timeline__date">2026</p>
+              <div>
+                <h4>Semana de Python, Daxus Latam</h4>
+                <p class="timeline__place">Curso intensivo</p>
+              </div>
+            </li>
+            <li>
+              <p class="timeline__date">2019 a 2024</p>
+              <div>
+                <h4>Instituto Atlético Pilar</h4>
+                <p class="timeline__place">Bachiller con orientación en Deporte</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="contact" id="contacto" aria-labelledby="contact-title">
+    <div class="contact__inner">
+      <h2 id="contact-title">Escribime</h2>
+      <p class="contact__intro">
+        Si tenés un negocio y querés un sitio o un catálogo, o si buscás a alguien para sumar a un equipo,
+        contame qué necesitás. Respondo por WhatsApp o por mail.
+      </p>
+
+      <ul class="contact__list">
+        <li>
+          <span class="contact__label">WhatsApp</span>
+          <a class="contact__value" href="https://wa.me/5491126453243" target="_blank" rel="noopener">+54 9 11 2645-3243</a>
+        </li>
+        <li>
+          <span class="contact__label">Email</span>
+          <a class="contact__value" href="mailto:renzocabanela917@gmail.com">renzocabanela917@gmail.com</a>
+          <button class="contact__copy" type="button" data-copy="renzocabanela917@gmail.com">Copiar</button>
+        </li>
+      </ul>
+    </div>
+
+    <footer class="footer">
+      <p>Renzo Cabanela Quantin, 2026</p>
+      <p>Villa Rosa, Pilar, Buenos Aires</p>
+      <a href="#top">Volver arriba</a>
+    </footer>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
